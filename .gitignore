@@ -1,0 +1,11 @@
+# Python environments and cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Downloaded dataset and trained checkpoint
+data/
+*.pth
+
+# Partial downloads
+*.part
